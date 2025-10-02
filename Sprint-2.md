@@ -11,7 +11,7 @@
 Diagram for analytics pipeline
 
 # Architectural Design:
-Complete architectural design (backend, frontend, analytics)
+Complete architectural design with patterns and tactitcs (backend, frontend, analytics). Explain rationale.
 
 # Implemented Features:
 ## Functionalities:
