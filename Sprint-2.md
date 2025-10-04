@@ -49,7 +49,14 @@ This diagram contains a general overview of the system context, how the differen
 4. Smart features - Persistencia al estar offline
 5. Authentication - Vista login
 6. External services - API de tiempo ( Clima )
+
 ## Views:
-1. Login
-2. Feed
-3. Detalle noticia+Sección comentarios
+### 1. Login
+#### Kotlin:
+#### Flutter:
+### 2. Feed
+#### Kotlin:
+#### Flutter:
+### 3. Detalle noticia+Sección comentarios
+#### Kotlin:
+#### Flutter:
