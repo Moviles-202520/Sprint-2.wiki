@@ -13,6 +13,10 @@ Diagram for analytics pipeline
 # Architectural Design:
 Complete architectural design with patterns and tactitcs (backend, frontend, analytics). Explain rationale.
 
+Architectural and design patterns:
+1. MVVM
+2.  
+
 # Implemented Features:
 ## Functionalities:
 1. Sensor - Huella
