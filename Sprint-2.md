@@ -8,14 +8,38 @@
 
 
 # Analytics Pipeline:
-Diagram for analytics pipeline
+The analytics pipeline will follow a pipes and filter style, in which data will flow through various stages and be processed. From the Supabase backend database, following a python project which will process the data, and finally reaching a PowerBI file that will present the data in a dashboard for answering the business questions.
+
+<img width="832" height="217" alt="image" src="https://github.com/user-attachments/assets/e18ccad9-47b1-4930-a735-18fc22470e9e" />
+
 
 # Architectural Design:
 Complete architectural design with patterns and tactitcs (backend, frontend, analytics). Explain rationale.
 
 Architectural and design patterns:
-1. MVVM
-2.  
+## 1. UML Diagram: 
+
+This diagram presents the conceptual entities that will interact in our system. This is not a class diagram, as we don't know yet the detailed implementation of the real code classes. This is just conceptual and will serve as an input for the database diagram.
+
+<img width="1402" height="922" alt="image" src="https://github.com/user-attachments/assets/d1d9b89b-2ff4-4984-8b4a-8e669b9dc692" />
+
+## 2. Entity-Relationship Diagram: 
+
+This diagram contains all the tables that will be implemented in Supabase as a backend service, using PostgreSQL, with their corresponding constraints, keys and attributes.
+
+<img width="1447" height="545" alt="image" src="https://github.com/user-attachments/assets/4d010ca0-4025-48c1-bc99-7f3ae523893b" />
+
+## 3. Deployment Architecture Diagram: 
+
+This diagram contains a general overview of the system context, how the different components are going to interact, and the architectural style followed (MVVM). Inside the Android Application we are going to implement 5 different architectural patterns: 
+1. MVVM, which is the pattern suggested by Google for the interaction between the GUI and the business logic.
+2. Observer, because the View part constantly observes livedata from the ViewModel.
+3. Singleton, because the Model part will serve as a unique access point for remote data.
+4. Repository, because the Model part will invoke external services from Supabase and internal storage from local DAOs.
+5. DAO, which are the classes needed for managing a local offline repository. 
+
+<img width="1120" height="492" alt="image" src="https://github.com/user-attachments/assets/e05d177f-9356-45e2-8ab4-c4117018cbb1" />
+
 
 # Implemented Features:
 ## Functionalities:
