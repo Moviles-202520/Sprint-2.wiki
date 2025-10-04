@@ -21,13 +21,13 @@ Architectural and design patterns:
 
 This diagram presents the conceptual entities that will interact in our system. This is not a class diagram, as we don't know yet the detailed implementation of the real code classes. This is just conceptual and will serve as an input for the database diagram.
 
-<img width="1402" height="922" alt="image" src="https://github.com/user-attachments/assets/d1d9b89b-2ff4-4984-8b4a-8e669b9dc692" />
+<img width="1402" height="800" alt="image" src="https://github.com/user-attachments/assets/d1d9b89b-2ff4-4984-8b4a-8e669b9dc692" />
 
 ## 2. Entity-Relationship Diagram: 
 
-This diagram contains all the tables that will be implemented in Supabase as a backend service, using PostgreSQL, with their corresponding constraints, keys and attributes.
+This diagram contains all the tables that will be implemented in Supabase as a backend service, using PostgreSQL, with their corresponding constraints, keys, relationships and attributes.
 
-<img width="1447" height="545" alt="image" src="https://github.com/user-attachments/assets/4d010ca0-4025-48c1-bc99-7f3ae523893b" />
+<img width="1447" height="500" alt="image" src="https://github.com/user-attachments/assets/4d010ca0-4025-48c1-bc99-7f3ae523893b" />
 
 ## 3. Deployment Architecture Diagram: 
 
