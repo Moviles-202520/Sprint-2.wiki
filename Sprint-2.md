@@ -45,8 +45,6 @@ The analytics pipeline will follow a pipes and filter style, in which data will 
 
 
 # Architectural Design:
-
-Architectural and design patterns:
 ## 1. UML Diagram: 
 
 This diagram presents the conceptual entities that will interact in our system. This is not a class diagram, as we don't know yet the detailed implementation of the real code classes. This is just conceptual and will serve as an input for the database diagram.
