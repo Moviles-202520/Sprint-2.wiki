@@ -1,3 +1,4 @@
+Project KANBAN with issues and milestones: https://github.com/orgs/Moviles-202520/projects/1
 
 # Business Questions:
 1. TYPE 2: What percentage of users who start writing a comment or rating actually complete and submit it? 
