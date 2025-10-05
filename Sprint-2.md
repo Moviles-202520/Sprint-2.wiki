@@ -70,21 +70,40 @@ This diagram contains a general overview of the system context, how the differen
 
 
 # Implemented Features:
+* Repositorio del proyecto de Kotlin: https://github.com/Moviles-202520/Sprint-2-Kotlin
+* Repositorio del proyecto de Flutter: https://github.com/Moviles-202520/Sprint-2-Flutter
 ## Functionalities:
-1. Sensor - Huella
-2. BQ2 - Sprint 1
-3. Context aware - Brillo pantalla
-4. Smart features - Persistencia al estar offline
-5. Authentication - Vista login
-6. External services - API de tiempo ( Clima )
+### 1. Sensor - Huella:
+* Kotlin:
+<img width="362" height="674" alt="image" src="https://github.com/user-attachments/assets/91e3763b-c92c-4030-8f6d-ca18aef8ad5e" />
+* Flutter: 
+### 2. BQ2 - Sprint 1: Esta funcionalidad se implemento en el backend al recopilar datos de las categorias visitadas, los filtros aplicados y la duracion de la sesion.
+<img width="981" height="448" alt="image" src="https://github.com/user-attachments/assets/1c374d32-58c7-4682-b96d-ac0ebd7f255f" />
+
+### 3. Context aware - Brillo pantalla:
+* Flutter: 
+
+### 4. Smart features - Persistencia al estar offline
+* Flutter:
+
+### 5. Authentication - Vista login: Esta funcionalidad se implemento en ambas plataformas con las views de login y register.
+### 6. External services - Supabase API: Para todo el funcionamiento de la aplicacion se utilizaron servicios externos de Supabase (aparte del modulo del authenticator).
+<img width="1522" height="969" alt="image" src="https://github.com/user-attachments/assets/68f6f7fc-4ae5-411e-9352-de6f19c8fdb4" />
+
 
 ## Views:
-### 1. Login
+### 1. Login + register:
 #### Kotlin:
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/1f1576e2-21c2-4091-b43d-902fe3c06104" />
+
 #### Flutter:
-### 2. Feed
+### 2. Feed:
 #### Kotlin:
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/b6c00777-0fff-4b85-b93b-5c68eeb6ef2f" />
+
 #### Flutter:
-### 3. Detalle noticia+Sección comentarios
+### 3. Detalle noticia+Sección comentarios:
 #### Kotlin:
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/2a848d67-5ab4-44cd-9d33-ed40688a4608" />
+
 #### Flutter:
