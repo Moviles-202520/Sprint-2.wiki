@@ -115,6 +115,8 @@ Para todo el funcionamiento de la aplicacion se utilizaron servicios externos de
 <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/1f1576e2-21c2-4091-b43d-902fe3c06104" />
 
 #### Flutter:
+<img width="407" height="932" alt="image" src="https://github.com/user-attachments/assets/a8f6f3d3-6a04-4942-8ada-0d99404213d5" />
+
 
 ### 2. Feed:
 #### Kotlin:
