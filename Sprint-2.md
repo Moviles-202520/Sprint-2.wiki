@@ -26,6 +26,18 @@ You can see the repo for the analytics pipeline here: https://github.com/Moviles
 
 The analytics pipeline will follow a pipes and filter style, in which data will flow through various stages and be processed. From the Supabase backend database, following a python project which will process the data, and finally reaching a PowerBI file that will present the data in a dashboard for answering the business questions.
 
+
+    * This repository consists on the analytics pipeline composed by a jupyter notebook. And a dashboard made in power Bi
+    * The BQ that is being answered by this analytics pipeline is: Which news categories consistently show the highest level of polarization in user ratings?
+    * In this Jupyter Notebook we extract the two tables of the database interested in: Categories and News_items. Apply transformations needed and export new csv files
+    * In the dashboard there are four tables. That help us as a team analyze and answer the question.
+    * The first one is an average of the reliability rating posted by users. If a category has a low average on reliability it is posible that the category shows high levels of polarization
+    * The second metric shows the average amount of comments per news_item by category. This helps us by showing which category users engage more with generally with more engagement comes more polarization
+    * The third one displays the amount of news flagged as fake or truthfull by category- The category that has the greatest amount of fake news tends to be the more polarized one
+    * Finally the dashboard shows the amount of news flagged as manipulated or clean by category. The category that has the greatest amount of manipulated news tends to be the more polarized one
+
+
+
 <img width="832" height="217" alt="image" src="https://github.com/user-attachments/assets/e18ccad9-47b1-4930-a735-18fc22470e9e" />
 
 
