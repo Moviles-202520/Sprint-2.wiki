@@ -1,11 +1,24 @@
 
 # Business Questions:
-1. What percentage of users who start writing a comment or rating actually complete and submit it? T2
-2. How does the implementation of category-based filtering features impact session length? T2
-3. Which news categories consistently show the highest level of polarization in user ratings? T3
-4. How does the distribution of veracity ratings for a single article change over time (e.g., first 24 hours vs. first week)? T5
-5. What is the average session duration for users across different device types and operating systems? T1
+1. TYPE 2: What percentage of users who start writing a comment or rating actually complete and submit it? 
 
+Justification: High abandonment rates indicate UX friction points that prevent users from contributing valuable ratings, directly impacting the quality and quantity of our verification data.
+
+2. TYPE 2: How does the implementation of category-based filtering features impact session length? 
+
+Justification: Category filters help users find relevant content faster, and measuring their impact on engagement helps validate whether personalization features improve user satisfaction.
+
+3. TYPE 3: Which news categories consistently show the highest level of polarization in user ratings?
+
+Justification: Highly polarized categories may need special moderation features, additional fact-checking resources, or different UI treatments to encourage more balanced discussions.
+
+4. TYPE 5: How does the distribution of veracity ratings for a single article change over time (e.g., first 24 hours vs. first week)?
+
+Justification: Early rating patterns help improve real-time content recommendations for users, while the temporal data provides valuable insights to news organizations about how public opinion evolves.
+
+5. TYPE 1: What is the average session duration for users across different device types and operating systems?
+
+Justification: Session duration varies significantly across platforms, and this data helps prioritize development resources and optimize the user experience for our primary user devices.
 
 # Analytics Pipeline:
 The analytics pipeline will follow a pipes and filter style, in which data will flow through various stages and be processed. From the Supabase backend database, following a python project which will process the data, and finally reaching a PowerBI file that will present the data in a dashboard for answering the business questions.
