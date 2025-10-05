@@ -21,6 +21,9 @@ Justification: Early rating patterns help improve real-time content recommendati
 Justification: Session duration varies significantly across platforms, and this data helps prioritize development resources and optimize the user experience for our primary user devices.
 
 # Analytics Pipeline:
+
+You can see the repo for the analytics pipeline here: https://github.com/Moviles-202520/Sprint-2-Analytics
+
 The analytics pipeline will follow a pipes and filter style, in which data will flow through various stages and be processed. From the Supabase backend database, following a python project which will process the data, and finally reaching a PowerBI file that will present the data in a dashboard for answering the business questions.
 
 <img width="832" height="217" alt="image" src="https://github.com/user-attachments/assets/e18ccad9-47b1-4930-a735-18fc22470e9e" />
