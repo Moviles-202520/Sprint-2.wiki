@@ -40,8 +40,9 @@ The analytics pipeline will follow a pipes and filter style, in which data will 
 
 <img width="832" height="217" alt="image" src="https://github.com/user-attachments/assets/e18ccad9-47b1-4930-a735-18fc22470e9e" />
 
-
 <img width="1181" height="749" alt="image" src="https://github.com/user-attachments/assets/f8dea84f-7dd5-4c03-b265-3b18bba48584" />
+
+<img width="1291" height="723" alt="image" src="https://github.com/user-attachments/assets/812071d3-9537-4829-8e20-4758c423f070" />
 
 
 # Architectural Design:
