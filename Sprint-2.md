@@ -82,7 +82,7 @@ This diagram contains a general overview of the system context, how the differen
 * Kotlin:
 <img width="362" height="674" alt="image" src="https://github.com/user-attachments/assets/91e3763b-c92c-4030-8f6d-ca18aef8ad5e" />
 
-* Flutter: 
+* Flutter.
 
 ### 2. BQ2 - Sprint 1: 
 
@@ -92,11 +92,11 @@ Esta funcionalidad se implemento en el backend al recopilar datos de las categor
 
 ### 3. Context aware - Brillo pantalla:
 
-* Flutter: 
+* Se implemento solo en Flutter 
 
 ### 4. Smart features - Persistencia al estar offline
 
-* Flutter:
+* Se implemento solo en Flutter, utilizando persistencia local para guardar los comentarios.
 
 ### 5. Authentication - Vista login: 
 
