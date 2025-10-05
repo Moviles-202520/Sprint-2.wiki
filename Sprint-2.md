@@ -45,7 +45,6 @@ The analytics pipeline will follow a pipes and filter style, in which data will 
 
 
 # Architectural Design:
-Complete architectural design with patterns and tactitcs (backend, frontend, analytics). Explain rationale.
 
 Architectural and design patterns:
 ## 1. UML Diagram: 
