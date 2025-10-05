@@ -114,13 +114,18 @@ Para todo el funcionamiento de la aplicacion se utilizaron servicios externos de
 <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/1f1576e2-21c2-4091-b43d-902fe3c06104" />
 
 #### Flutter:
+
 ### 2. Feed:
 #### Kotlin:
 <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/b6c00777-0fff-4b85-b93b-5c68eeb6ef2f" />
 
 #### Flutter:
+<img width="914" height="886" alt="image" src="https://github.com/user-attachments/assets/846f6ed6-7582-4eed-9a4c-4182a4b58473" />
+
 ### 3. Detalle noticia+Sección comentarios:
 #### Kotlin:
 <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/2a848d67-5ab4-44cd-9d33-ed40688a4608" />
 
 #### Flutter:
+<img width="901" height="910" alt="image" src="https://github.com/user-attachments/assets/804ef64e-509c-4f5b-989f-f5384df356d5" />
+<img width="860" height="915" alt="image" src="https://github.com/user-attachments/assets/a1c61320-6e68-4f8c-b703-5ef5d88ab5e7" />
