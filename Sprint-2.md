@@ -132,3 +132,6 @@ Para todo el funcionamiento de la aplicacion se utilizaron servicios externos de
 #### Flutter:
 <img width="901" height="910" alt="image" src="https://github.com/user-attachments/assets/804ef64e-509c-4f5b-989f-f5384df356d5" />
 <img width="860" height="915" alt="image" src="https://github.com/user-attachments/assets/a1c61320-6e68-4f8c-b703-5ef5d88ab5e7" />
+
+# Ethics Video
+[dujMkGjRquE](https://youtu.be/dujMkGjRquE)
