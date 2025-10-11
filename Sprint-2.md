@@ -135,4 +135,3 @@ Para todo el funcionamiento de la aplicacion se utilizaron servicios externos de
 
 # Ethics Video
 [Link](https://youtu.be/dujMkGjRquE)
-{{#ev:youtube|dujMkGjRquE}}
